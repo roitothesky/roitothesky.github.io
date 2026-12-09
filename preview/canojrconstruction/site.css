@@ -176,14 +176,7 @@ h1 em {
 .strip-inner span + span { border-left: 1px solid #c4cbbb; }
 
 .section { padding-block: clamp(3.75rem, 7.4vw, 7.3rem); }
-.section-intro {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 2rem;
-  align-items: flex-end;
-  justify-content: space-between;
-  margin-bottom: 2.05rem;
-}
+.section-intro { margin-bottom: 2.05rem; }
 h2 {
   font-size: clamp(2rem, 4.2vw, 4rem);
   font-weight: 800;
@@ -191,7 +184,6 @@ h2 {
   letter-spacing: -.05em;
 }
 .eyebrow + h2 { margin-top: .6rem; }
-.section-intro > p { max-width: 39ch; color: var(--muted); }
 .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
 .service {
   padding: clamp(1.15rem, 2.8vw, 2.15rem);
@@ -200,25 +192,13 @@ h2 {
   border-top: 3px solid #8c9d71;
 }
 .service h3 {
-  margin: 1.15rem 0 .45rem;
+  margin: 0 0 .45rem;
   font-size: clamp(1.25rem, 1.75vw, 1.62rem);
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -.04em;
 }
 .service p { color: var(--muted); }
-.service-mark { display: block; position: relative; width: 1.8rem; height: 1.8rem; color: #465d37; }
-.mark-layout { border: 2px solid; }
-.mark-layout::before, .mark-layout::after,
-.mark-tile::before, .mark-tile::after,
-.mark-repair::before, .mark-repair::after { content: ""; position: absolute; }
-.mark-layout::before { top: 0; left: 55%; height: 100%; border-left: 2px solid; }
-.mark-layout::after { top: 48%; width: 55%; border-top: 2px solid; }
-.mark-tile { border: 2px solid; border-radius: .45rem; }
-.mark-tile::before { inset: 50% 0 auto; border-top: 2px solid; }
-.mark-tile::after { inset: 0 auto 0 50%; border-left: 2px solid; }
-.mark-repair::before { width: 1.7rem; height: .48rem; background: currentColor; top: .24rem; left: .05rem; border-radius: .11rem; }
-.mark-repair::after { width: .38rem; height: 1.3rem; background: currentColor; top: .43rem; left: .71rem; border-radius: .11rem; }
 
 .about { background: var(--stone); }
 .about-inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 6.2vw, 6.5rem); align-items: center; }
@@ -227,6 +207,7 @@ h2 {
 .review { margin-top: 1.6rem; padding: .2rem 0 .2rem 1rem; border-left: 2px solid #798d5f; }
 .review blockquote { font: italic 1.23rem/1.48 Georgia, serif; }
 .review figcaption { margin-top: .36rem; font-size: .9rem; color: var(--muted); }
+.work-link { display: inline-block; margin-top: 1.2rem; font-weight: 750; }
 
 .contact { background: var(--pine); color: var(--paper); padding-block: clamp(3rem, 6.2vw, 6rem); }
 .contact-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem 2rem; }
