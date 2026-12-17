@@ -204,7 +204,7 @@
           <article>
             <span class="service-icon service-email" aria-hidden="true"></span>
             <h3>Email marketing</h3>
-            <p>Build a list you own, then give people a reason to come back with campaigns they’ll want to open.</p>
+            <p>We help you grow an opt-in list, write newsletters, and track which links bring customers back to your business.</p>
           </article>
           <article>
             <span class="service-icon service-video" aria-hidden="true"></span>
@@ -260,8 +260,9 @@
             <label for="fieldEmail">Email address</label>
             <input id="fieldEmail" autocomplete="email" class="js-cm-email-input qa-input-email" maxlength="200" name="cm-tkthult-tkthult" required type="email">
           </div>
+          <label style="display:flex;align-items:baseline;gap:.65rem;line-height:1.5;font-size:.95rem"><input type="checkbox" id="newsletter-consent" required style="flex:none;accent-color:#2048ca"> Yes, email me occasional marketing tips from ROI To The Sky.</label>
           <button class="button newsletter-button" type="submit">Send me the tips</button>
-          <p class="newsletter-note">You can unsubscribe anytime.</p>
+          <p class="newsletter-note">Unsubscribe anytime. <a href="/privacy/" style="text-decoration:underline">Privacy policy</a></p>
           <noscript><p class="newsletter-note">Enable JavaScript to sign up.</p></noscript>
         </form>
       </div>
@@ -283,9 +284,22 @@
       <img src="images/roi-mark.png" width="32" height="32" alt="">
       <span>ROI To The Sky</span>
     </a>
-    <p class="footer-credit">© ROI To The Sky LLC <span class="footer-separator" aria-hidden="true">•</span> <span class="footer-georgia"><span class="georgia-icon" aria-hidden="true"></span>Created with love in Georgia</span></p>
+    <p class="footer-credit">© ROI To The Sky, LLC · <a href="/privacy/">Privacy policy</a> <span class="footer-separator" aria-hidden="true">•</span> <span class="footer-georgia"><span class="georgia-icon" aria-hidden="true"></span>Created with love in Georgia</span></p>
     <a class="footer-top" href="#top">Back to top</a>
   </footer>
+  <script>
+    const consent = document.getElementById('newsletter-consent');
+    const submitTips = document.querySelector('.newsletter-button');
+    function requireConsent(event) {
+      if (!consent.checked) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        consent.reportValidity();
+      }
+    }
+    submitTips.addEventListener('click', requireConsent, true);
+    consent.form.addEventListener('submit', requireConsent, true);
+  </script>
   <script src="https://js.createsend1.com/javascript/copypastesubscribeformlogic.js" defer></script>
 </body>
 </html>
